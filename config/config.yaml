@@ -1,0 +1,17 @@
+data:
+  raw_dir: data/raw/
+  preprocessed_dir: data/preprocessed/
+  annotations_dir: data/annotations/
+  sampling_rate: 256
+preprocessing:
+  bandpass_low: 0.5
+  bandpass_high: 40.0
+  notch_freq: 60.0
+  window_size: 5  # seconds
+  overlap: 0.5    # 50% overlap
+model:
+  lstm_units: 64
+  dropout: 0.3
+  learning_rate: 0.001
+  batch_size: 32
+  epochs: 50
